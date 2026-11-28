@@ -1,0 +1,200 @@
+{
+  "axes": [
+    [
+      0,
+      1,
+      2.5,
+      5
+    ],
+    [
+      0,
+      1,
+      3
+    ],
+    [
+      0,
+      0.5,
+      2
+    ]
+  ],
+  "volume": {
+    "shape": [
+      3,
+      2,
+      2
+    ],
+    "values": [
+      2,
+      0,
+      3,
+      1,
+      7,
+      4,
+      2,
+      -4,
+      1,
+      2,
+      5,
+      0
+    ]
+  },
+  "rays": [
+    {
+      "id": "face",
+      "origin": [
+        -1,
+        1,
+        0.3
+      ],
+      "raw_direction": [
+        1,
+        0,
+        0
+      ],
+      "window": [
+        0,
+        8
+      ],
+      "dead_intervals": [
+        [
+          2.3,
+          3.6
+        ]
+      ]
+    },
+    {
+      "id": "diagonal",
+      "origin": [
+        -1,
+        -1,
+        -1
+      ],
+      "raw_direction": [
+        2,
+        2,
+        2
+      ],
+      "window": [
+        0,
+        7
+      ],
+      "dead_intervals": []
+    },
+    {
+      "id": "outside",
+      "origin": [
+        -1,
+        3,
+        0.3
+      ],
+      "raw_direction": [
+        1,
+        0,
+        0
+      ],
+      "window": [
+        0,
+        8
+      ],
+      "dead_intervals": []
+    },
+    {
+      "id": "reverse",
+      "origin": [
+        5,
+        0.5,
+        0.1
+      ],
+      "raw_direction": [
+        -1,
+        0,
+        0
+      ],
+      "window": [
+        0,
+        5
+      ],
+      "dead_intervals": [
+        [
+          0,
+          4.3
+        ]
+      ]
+    }
+  ],
+  "ray_pose_versions": {
+    "p1": {
+      "face": [
+        -1,
+        1,
+        0.3
+      ]
+    },
+    "p2": {
+      "face": [
+        -1,
+        0.9,
+        0.3
+      ]
+    }
+  },
+  "requests": [
+    {
+      "pose": "p1",
+      "masked": [
+        [
+          1,
+          1,
+          0
+        ]
+      ],
+      "weights": [
+        1,
+        2,
+        1,
+        0.5
+      ],
+      "mode": "mean",
+      "coverage_ratio": 0.65
+    },
+    {
+      "pose": "p1",
+      "masked": [],
+      "weights": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "mode": "sum",
+      "coverage_ratio": 0.15
+    },
+    {
+      "pose": "p2",
+      "masked": [
+        [
+          2,
+          1,
+          1
+        ]
+      ],
+      "weights": [
+        1,
+        1,
+        2,
+        1
+      ],
+      "mode": "mean",
+      "coverage_ratio": 0.65
+    }
+  ],
+  "limits": {
+    "workspace_bytes": 32768,
+    "large_volume": [
+      2000,
+      2000,
+      1200
+    ],
+    "atol": 1e-10
+  }
+}
